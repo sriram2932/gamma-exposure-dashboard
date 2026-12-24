@@ -1,0 +1,260 @@
+{
+  "underlying": "Sample Index",
+  "spot": 5000,
+  "rate_pct": 4.0,
+  "note": "Made up sample chain. No real underlying, no live data.",
+  "contracts": [
+    {
+      "strike": 4600,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 2000,
+      "iv_pct": 18.6
+    },
+    {
+      "strike": 4600,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 48000,
+      "iv_pct": 20.1
+    },
+    {
+      "strike": 4700,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 3500,
+      "iv_pct": 17.7
+    },
+    {
+      "strike": 4700,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 72000,
+      "iv_pct": 19.2
+    },
+    {
+      "strike": 4800,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 6000,
+      "iv_pct": 16.8
+    },
+    {
+      "strike": 4800,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 55000,
+      "iv_pct": 18.3
+    },
+    {
+      "strike": 4900,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 9000,
+      "iv_pct": 15.9
+    },
+    {
+      "strike": 4900,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 30000,
+      "iv_pct": 17.4
+    },
+    {
+      "strike": 5000,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 14000,
+      "iv_pct": 15.0
+    },
+    {
+      "strike": 5000,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 18000,
+      "iv_pct": 16.5
+    },
+    {
+      "strike": 5100,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 22000,
+      "iv_pct": 14.1
+    },
+    {
+      "strike": 5100,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 11000,
+      "iv_pct": 15.6
+    },
+    {
+      "strike": 5200,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 38000,
+      "iv_pct": 13.2
+    },
+    {
+      "strike": 5200,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 7000,
+      "iv_pct": 14.7
+    },
+    {
+      "strike": 5300,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 65000,
+      "iv_pct": 12.3
+    },
+    {
+      "strike": 5300,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 4500,
+      "iv_pct": 13.8
+    },
+    {
+      "strike": 5400,
+      "option_type": "call",
+      "expiry_days": 7,
+      "open_interest": 42000,
+      "iv_pct": 11.4
+    },
+    {
+      "strike": 5400,
+      "option_type": "put",
+      "expiry_days": 7,
+      "open_interest": 3000,
+      "iv_pct": 12.9
+    },
+    {
+      "strike": 4600,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 1100,
+      "iv_pct": 20.6
+    },
+    {
+      "strike": 4600,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 26400,
+      "iv_pct": 22.1
+    },
+    {
+      "strike": 4700,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 1925,
+      "iv_pct": 19.7
+    },
+    {
+      "strike": 4700,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 39600,
+      "iv_pct": 21.2
+    },
+    {
+      "strike": 4800,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 3300,
+      "iv_pct": 18.8
+    },
+    {
+      "strike": 4800,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 30250,
+      "iv_pct": 20.3
+    },
+    {
+      "strike": 4900,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 4950,
+      "iv_pct": 17.9
+    },
+    {
+      "strike": 4900,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 16500,
+      "iv_pct": 19.4
+    },
+    {
+      "strike": 5000,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 7700,
+      "iv_pct": 17.0
+    },
+    {
+      "strike": 5000,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 9900,
+      "iv_pct": 18.5
+    },
+    {
+      "strike": 5100,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 12100,
+      "iv_pct": 16.1
+    },
+    {
+      "strike": 5100,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 6050,
+      "iv_pct": 17.6
+    },
+    {
+      "strike": 5200,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 20900,
+      "iv_pct": 15.2
+    },
+    {
+      "strike": 5200,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 3850,
+      "iv_pct": 16.7
+    },
+    {
+      "strike": 5300,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 35750,
+      "iv_pct": 14.3
+    },
+    {
+      "strike": 5300,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 2475,
+      "iv_pct": 15.8
+    },
+    {
+      "strike": 5400,
+      "option_type": "call",
+      "expiry_days": 35,
+      "open_interest": 23100,
+      "iv_pct": 13.4
+    },
+    {
+      "strike": 5400,
+      "option_type": "put",
+      "expiry_days": 35,
+      "open_interest": 1650,
+      "iv_pct": 14.9
+    }
+  ]
+}
