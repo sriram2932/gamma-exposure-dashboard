@@ -1,0 +1,23 @@
+Sample Index gamma exposure (sample chain, made up data)
+Spot 5,000.00, rate 4.0%, 36 contract lines, expiries 7d, 35d
+
+Net GEX: -$1.94bn per 1% move (short gamma)
+Gross GEX: $15.16bn per 1% move
+Call wall: 5,100 ($1.87bn)
+Put wall: 4,900 (-$2.18bn)
+Gamma flip: 5,033.2 (+0.66% from spot)
+Net dealer delta: 13,433,261 shares
+Open interest: 312,325 calls, 385,175 puts
+Busiest strike: 5,000 holds 23.4% of gross GEX
+
+Expiry split:
+    7d  net   -$1.67bn  gross    $9.40bn  open interest 450,000
+   35d  net   -$270.1m  gross    $5.76bn  open interest 247,500
+
+Hedge flow if spot moves (gamma held fixed):
+  -2%  dealers sell about 774,358 shares ($3.87bn) to re-hedge
+  -1%  dealers sell about 387,179 shares ($1.94bn) to re-hedge
+  +1%  dealers buy about 387,179 shares ($1.94bn) to re-hedge
+  +2%  dealers buy about 774,358 shares ($3.87bn) to re-hedge
+
+Sign convention: dealers treated as long calls and short puts, so call gamma counts positive and put gamma negative. Open interest does not show who holds what, so this is an assumption, not a fact.

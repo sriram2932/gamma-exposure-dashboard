@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sample Index gamma exposure dashboard</title>
+<style>
+body { font-family: sans-serif; margin: 2rem auto; max-width: 960px;
+  padding: 0 1rem; color: #1a1a1a; }
+.cards { display: flex; flex-wrap: wrap; gap: 1rem; }
+.card { border: 1px solid #ccc; border-radius: 8px; padding: 1rem;
+  min-width: 180px; }
+.card .label { font-size: 0.85rem; color: #555; }
+.card .value { font-size: 1.4rem; font-weight: bold; }
+table { border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.7rem;
+  text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+.note { color: #444; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Sample Index gamma exposure</h1>
+<p>Spot 5,000.00. Sample chain, made up data. No live prices,
+no financial advice. GEX is dollars of dealer delta per 1% move.</p>
+<div class="cards">
+<div class="card"><div class="label">Net GEX</div>
+<div class="value">-$1.94bn</div><div>short gamma</div></div>
+<div class="card"><div class="label">Gross GEX</div>
+<div class="value">$15.16bn</div></div>
+<div class="card"><div class="label">Call wall</div>
+<div class="value">5,100</div>
+<div>$1.87bn</div></div>
+<div class="card"><div class="label">Put wall</div>
+<div class="value">4,900</div>
+<div>-$2.18bn</div></div>
+<div class="card"><div class="label">Gamma flip</div>
+<div class="value">5,033.2 (+0.66%)</div></div>
+</div>
+<h2>By strike</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="90" y="28" font-family="sans-serif" font-size="18">Sample Index gamma exposure by strike (sample data)</text>
+<line x1="90" y1="255.0" x2="870" y2="255.0" stroke="#333" stroke-width="1"/>
+<rect x="101.1" y="253.7" width="31.2" height="1.3" fill="#1a7f4b"/>
+<rect x="134.3" y="255.0" width="31.2" height="33.9" fill="#b3261e"/>
+<text x="133.3" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">4,600</text>
+<rect x="187.8" y="250.8" width="31.2" height="4.2" fill="#1a7f4b"/>
+<rect x="221.0" y="255.0" width="31.2" height="96.9" fill="#b3261e"/>
+<text x="220.0" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">4,700</text>
+<rect x="274.5" y="237.7" width="31.2" height="17.3" fill="#1a7f4b"/>
+<rect x="307.7" y="255.0" width="31.2" height="172.1" fill="#b3261e"/>
+<text x="306.7" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">4,800</text>
+<rect x="361.1" y="191.8" width="31.2" height="63.2" fill="#1a7f4b"/>
+<rect x="394.3" y="255.0" width="31.2" height="205.0" fill="#b3261e"/>
+<text x="393.3" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">4,900</text>
+<rect x="447.8" y="101.6" width="31.2" height="153.4" fill="#1a7f4b"/>
+<rect x="481.0" y="255.0" width="31.2" height="179.7" fill="#b3261e"/>
+<text x="480.0" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">5,000</text>
+<line x1="480.0" y1="50" x2="480.0" y2="460" stroke="#555" stroke-dasharray="4 4"/>
+<text x="480.0" y="42" font-family="sans-serif" font-size="12" text-anchor="middle">spot</text>
+<rect x="534.5" y="78.9" width="31.2" height="176.1" fill="#1a7f4b"/>
+<rect x="567.7" y="255.0" width="31.2" height="85.4" fill="#b3261e"/>
+<text x="566.7" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">5,100</text>
+<rect x="621.1" y="147.7" width="31.2" height="107.3" fill="#1a7f4b"/>
+<rect x="654.3" y="255.0" width="31.2" height="22.3" fill="#b3261e"/>
+<text x="653.3" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">5,200</text>
+<rect x="707.8" y="179.5" width="31.2" height="75.5" fill="#1a7f4b"/>
+<rect x="741.0" y="255.0" width="31.2" height="5.7" fill="#b3261e"/>
+<text x="740.0" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">5,300</text>
+<rect x="794.5" y="232.1" width="31.2" height="22.9" fill="#1a7f4b"/>
+<rect x="827.7" y="255.0" width="31.2" height="2.0" fill="#b3261e"/>
+<text x="826.7" y="485" font-family="sans-serif" font-size="12" text-anchor="middle">5,400</text>
+<text x="90" y="510" font-family="sans-serif" font-size="12">Green: call GEX. Red: put GEX. Dollars of dealer delta per 1% move. Made up sample chain.</text>
+</svg>
+
+<table>
+<tr><th>Strike</th><th>Call OI</th><th>Put OI</th><th>Call GEX</th>
+<th>Put GEX</th><th>Net GEX</th></tr>
+<tr><td>4,600</td><td>3,100</td><td>74,400</td><td>$13.6m</td><td>-$361.0m</td><td>-$347.4m</td></tr>
+<tr><td>4,700</td><td>5,425</td><td>111,600</td><td>$44.6m</td><td>-$1.03bn</td><td>-$986.8m</td></tr>
+<tr><td>4,800</td><td>9,300</td><td>85,250</td><td>$184.3m</td><td>-$1.83bn</td><td>-$1.65bn</td></tr>
+<tr><td>4,900</td><td>13,950</td><td>46,500</td><td>$672.8m</td><td>-$2.18bn</td><td>-$1.51bn</td></tr>
+<tr><td>5,000</td><td>21,700</td><td>27,900</td><td>$1.63bn</td><td>-$1.91bn</td><td>-$279.7m</td></tr>
+<tr><td>5,100</td><td>34,100</td><td>17,050</td><td>$1.87bn</td><td>-$909.2m</td><td>$964.9m</td></tr>
+<tr><td>5,200</td><td>58,900</td><td>10,850</td><td>$1.14bn</td><td>-$237.0m</td><td>$904.9m</td></tr>
+<tr><td>5,300</td><td>100,750</td><td>6,975</td><td>$803.4m</td><td>-$61.1m</td><td>$742.4m</td></tr>
+<tr><td>5,400</td><td>65,100</td><td>4,650</td><td>$243.8m</td><td>-$21.1m</td><td>$222.7m</td></tr>
+</table>
+<h2>Hedge flow if spot moves</h2>
+<table>
+<tr><th>Move</th><th>Dealers</th><th>Shares</th><th>Value</th></tr>
+<tr><td>-2%</td><td>sell</td><td>774,358 shares</td><td>$3.87bn</td></tr>
+<tr><td>-1%</td><td>sell</td><td>387,179 shares</td><td>$1.94bn</td></tr>
+<tr><td>+1%</td><td>buy</td><td>387,179 shares</td><td>$1.94bn</td></tr>
+<tr><td>+2%</td><td>buy</td><td>774,358 shares</td><td>$3.87bn</td></tr>
+</table>
+<p class="note">Sign convention: dealers treated as long calls and short puts, so call gamma counts positive and put gamma negative. Open interest does not show who holds what, so this is an assumption, not a fact.</p>
+</body>
+</html>
